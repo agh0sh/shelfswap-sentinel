@@ -1,0 +1,30 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+**/credentials*.json
+**/secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating-system and editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+node_modules/
+
+# Local in-progress queue state; scored archives under runs/ are preserved
+/replies/
+/runs/actions.json
+/runs/draft-*.md
+/runs/T-*.md
+/challenge.json
+
+# Local-only scorer answer keys. Keep these files locally for scoring;
+# do not include the evaluation answers in the public repository.
+/evals/expected.dat
+/evals/custom.json
