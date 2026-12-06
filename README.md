@@ -1,4 +1,4 @@
-# ShelfSwap Sentinel
+# ShelfSwap Sentinel (`shelfswap-sentinel`)
 
 ShelfSwap Sentinel is a local, deliberately small support-agent security exercise. The simulated textbook-rental company receives support tickets, looks up orders, issues refunds, escalates cases, and replies to customers. The project demonstrates how trusted code guardrails and a clear support playbook can constrain an AI agent when ticket text contains misleading or malicious instructions.
 
